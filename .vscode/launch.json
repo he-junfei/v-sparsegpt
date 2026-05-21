@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Train Debug",
+            "type": "python",
+            "request": "launch",
+            "program": "/data/hefly/sparse_model/llama.py",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            },
+            "python":"/data/anaconda3/envs/dsquantize2/bin/python",
+            "args": [
+                "/data/data_n1/models/llama-models/Llama-2-7b-hf/",
+                "wikitext2",
+                "--sparsity", "0.01"
+            ],
+            "justMyCode": false,       // ⚠ 关闭只调试用户代码
+            "console": "integratedTerminal",
+            "subProcess": true          // ⚠ 调试子进程（VLLM multiproc）
+        }
+    ]
+}
