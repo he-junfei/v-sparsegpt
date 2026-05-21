@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File with Layer Range on DeepSeek Env",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "python": "/data/lyh/deepseek_env/bin/python",
+            "env": {
+                "CUDA_VISIBLE_DEVICES": "2,3"
+            },
+            "args": [
+                "${input:start_layer}",
+                "${input:end_layer}"
+            ]
+        }
+    ],
+    "inputs": [
+        {
+            "id": "start_layer",
+            "type": "promptString",
+            "description": "请输入 start_layer（整数）"
+        },
+        {
+            "id": "end_layer",
+            "type": "promptString",
+            "description": "请输入 end_layer（整数）"
+        }
+    ]
+}
